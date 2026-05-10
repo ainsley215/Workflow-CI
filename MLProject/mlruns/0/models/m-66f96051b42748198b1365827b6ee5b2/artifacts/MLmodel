@@ -1,0 +1,36 @@
+artifact_path: file:C:/Users/ainsl/Downloads/Workflow-CI/MLProject/mlruns/0/models/m-66f96051b42748198b1365827b6ee5b2/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.12.0
+model_id: m-66f96051b42748198b1365827b6ee5b2
+model_size_bytes: 17372803
+model_uuid: m-66f96051b42748198b1365827b6ee5b2
+prompts: null
+run_id: 30d13555dab4402ab37d108b6d178836
+signature:
+  inputs: '[{"type": "double", "name": "credit_score", "required": true}, {"type":
+    "double", "name": "country", "required": true}, {"type": "double", "name": "gender",
+    "required": true}, {"type": "double", "name": "age", "required": true}, {"type":
+    "double", "name": "tenure", "required": true}, {"type": "double", "name": "balance",
+    "required": true}, {"type": "double", "name": "products_number", "required": true},
+    {"type": "double", "name": "credit_card", "required": true}, {"type": "double",
+    "name": "active_member", "required": true}, {"type": "double", "name": "estimated_salary",
+    "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-05-10 01:47:02.890768'
